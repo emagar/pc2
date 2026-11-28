@@ -1,8 +1,8 @@
-- [Examen final](#orgf21d779)
-  - [Algunos recursos](#orgee7da0b)
-- [Examen parcial](#orgb31d7c4)
-  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#org8ade716)
-  - [Algunos desarrollos relevantes](#org3b826ba)
+- [Examen final](#org233fc27)
+  - [Algunos recursos](#org791a338)
+- [Examen parcial](#orgdf07b1c)
+  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#org70d7cc0)
+  - [Algunos desarrollos relevantes](#org95e511a)
 
 **Trabajos parcial y final**
 
@@ -11,7 +11,7 @@
 La evaluación del curso será una investigación y un análisis de la elección general que Israel celebrará el 27 de octubre próximo. El examen parcial consistirá en la entrega de un reporte general de la elección de la 26a Knesset. El examen final será un análisis de la negociación para hacer el nuevo gobierno israelí.
 
 
-<a id="orgf21d779"></a>
+<a id="org233fc27"></a>
 
 # Examen final
 
@@ -47,17 +47,17 @@ Laver y Shepsle ilustran esto con ejemplos de Alemania y de Irlanda. Lo anterior
 Con su reporte listo, prepararán una presentación de la conclusión de máximo 10 minutos. La presentación dará los elementos relevantes del contexto, justificará los supuestos, resumirá su análisis, y extraerá la importancia de su conclusión. Encontrarán recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg).
 
 
-<a id="orgee7da0b"></a>
+<a id="org791a338"></a>
 
 ## Algunos recursos
 
 -   Artículo del *New York Times* del 17nov2026 sobre la elección del nuevo *Speaker* de la 26a Knesset [aquí](./prensa/speaker-nyt-17nov2026.md).
--   La tentación
+-   ¿Tentación o patadas de ahogado?
 
-![img](./pics/Baja California's statewide nighttime lights for 2018.png "*Screenshot* del NYT 28nov2026")
+![img](./pics/nyt28nov2026.png "*Screenshot* del NYT 28nov2026")
 
 
-<a id="orgb31d7c4"></a>
+<a id="orgdf07b1c"></a>
 
 # Examen parcial
 
@@ -75,7 +75,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   una conclusión que recapitule la investigación.
 
 
-<a id="org8ade716"></a>
+<a id="org70d7cc0"></a>
 
 ## Consulte estos enlaces, tienen recursos útiles para investigar el caso
 
@@ -128,7 +128,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   <https://en.idi.org.il/israeli-elections-and-parties/elections/2022/>
 
 
-<a id="org3b826ba"></a>
+<a id="org95e511a"></a>
 
 ## Algunos desarrollos relevantes
 
