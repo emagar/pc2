@@ -1,11 +1,11 @@
-- [Examen final](#orgd839939)
-  - [Tips para la presentación](#org0ee35c3)
-  - [Enunciado del trabajo final](#orgdd420d8)
-  - [Winset calculator](#org0d4afd4)
-  - [Algunos recursos](#org76aff5a)
-- [Examen parcial](#org6d7b0d3)
-  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#org9c62af5)
-  - [Algunos desarrollos relevantes](#org0bdb59c)
+- [Examen final](#org0ada96b)
+  - [Tips para la presentación](#org7a15ad5)
+  - [Enunciado del trabajo final](#orgf1df0f9)
+  - [Winset calculator](#org5e89b25)
+  - [Algunos recursos](#org5a256a1)
+- [Examen parcial](#org3d4cc18)
+  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#org99f37bd)
+  - [Algunos desarrollos relevantes](#org1123c12)
 
 **Trabajos parcial y final**
 
@@ -14,21 +14,21 @@
 La evaluación del curso será una investigación y un análisis de la elección general que Israel celebrará el 27 de octubre próximo. El examen parcial consistirá en la entrega de un reporte general de la elección de la 26a Knesset. El examen final será un análisis de la negociación para hacer el nuevo gobierno israelí.
 
 
-<a id="orgd839939"></a>
+<a id="org0ada96b"></a>
 
 # Examen final
 
 Será el 12 de diciembre a las 11:30am cuando entregará un trabajo en equipo, hará una presentación en equipo, y hará una prueba escrita (como lo estipula el reglamento).
 
 
-<a id="org0ee35c3"></a>
+<a id="org7a15ad5"></a>
 
 ## Tips para la presentación
 
-Encontrará recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg).
+Encontrará recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips-emm.md) (y otras más [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg)).
 
 
-<a id="orgdd420d8"></a>
+<a id="orgf1df0f9"></a>
 
 ## Enunciado del trabajo final
 
@@ -62,14 +62,14 @@ Laver y Shepsle ilustran esto con ejemplos de Alemania y de Irlanda. Lo anterior
 Con su reporte listo, prepararán una presentación de la conclusión de máximo 10 minutos. La presentación dará los elementos relevantes del contexto, justificará los supuestos, resumirá su análisis, y extraerá la importancia de su conclusión. Encontrarán recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg).
 
 
-<a id="org0d4afd4"></a>
+<a id="org5e89b25"></a>
 
 ## Winset calculator
 
 Existe una herramienta, llamada [Winset calculator](https://github.com/emagar/ep3/tree/master/clases/03dem-parl/winsetCalc), para el análisis de escenarios en más de dos dimensiones. Está escrita en [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), un lenguaje informático viejo pero simple que aún es posible echar a andar desde la consola de sus máquinas. Analiza conceptos que no utilizamos (como los partidos fuertes), pero ofrece la posibilidad de verificar si el status quo y otras alternativas son vulnerables o invulnerables.
 
 
-<a id="org76aff5a"></a>
+<a id="org5a256a1"></a>
 
 ## Algunos recursos
 
@@ -79,7 +79,7 @@ Existe una herramienta, llamada [Winset calculator](https://github.com/emagar/ep
 ![img](./pics/nyt28nov2026.png "*Screenshot* del NYT 28nov2026")
 
 
-<a id="org6d7b0d3"></a>
+<a id="org3d4cc18"></a>
 
 # Examen parcial
 
@@ -97,7 +97,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   una conclusión que recapitule la investigación.
 
 
-<a id="org9c62af5"></a>
+<a id="org99f37bd"></a>
 
 ## Consulte estos enlaces, tienen recursos útiles para investigar el caso
 
@@ -150,7 +150,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   <https://en.idi.org.il/israeli-elections-and-parties/elections/2022/>
 
 
-<a id="org0bdb59c"></a>
+<a id="org1123c12"></a>
 
 ## Algunos desarrollos relevantes
 
