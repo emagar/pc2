@@ -1,11 +1,11 @@
-- [Examen final](#org6d97625)
-  - [Tips para la presentación](#org76dade8)
-  - [Enunciado del trabajo final](#orge22b206)
-  - [Winset calculator](#org97d0114)
-  - [Algunos recursos](#org95cf274)
-- [Examen parcial](#org0677aa0)
-  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#org955fab7)
-  - [Algunos desarrollos relevantes](#org38b2db3)
+- [Examen final](#org9d2f9d2)
+  - [Tips para la presentación](#org2c6ce94)
+  - [Enunciado del trabajo final](#orgb757c3b)
+  - [Winset calculator](#org9df5793)
+  - [Algunos recursos](#org4b59dfb)
+- [Examen parcial](#org8767d85)
+  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#org1ce8219)
+  - [Algunos desarrollos relevantes](#org66b40a3)
 
 **Trabajos parcial y final**
 
@@ -14,21 +14,21 @@
 La evaluación del curso será una investigación y un análisis de la elección general que Israel celebrará el 27 de octubre próximo. El examen parcial consistirá en la entrega de un reporte general de la elección de la 26a Knesset. El examen final será un análisis de la negociación para hacer el nuevo gobierno israelí.
 
 
-<a id="org6d97625"></a>
+<a id="org9d2f9d2"></a>
 
 # Examen final
 
 Será el 12 de diciembre a las 11:30am cuando entregará un trabajo en equipo, hará una presentación en equipo, y hará una prueba escrita (como lo estipula el reglamento).
 
 
-<a id="org76dade8"></a>
+<a id="org2c6ce94"></a>
 
 ## Tips para la presentación
 
 Encontrará recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips-emm.md) (y otras más [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg)).
 
 
-<a id="orge22b206"></a>
+<a id="orgb757c3b"></a>
 
 ## Enunciado del trabajo final
 
@@ -62,14 +62,14 @@ Laver y Shepsle ilustran esto con ejemplos de Alemania y de Irlanda. Lo anterior
 Con su reporte listo, prepararán una presentación de la conclusión de máximo 10 minutos. La presentación dará los elementos relevantes del contexto, justificará los supuestos, resumirá su análisis, y extraerá la importancia de su conclusión. Encontrarán recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg).
 
 
-<a id="org97d0114"></a>
+<a id="org9df5793"></a>
 
 ## Winset calculator
 
 Existe una herramienta, llamada [Winset calculator](https://github.com/emagar/ep3/tree/master/clases/03dem-parl/winsetCalc), para el análisis de escenarios en más de dos dimensiones. Está escrita en [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), un lenguaje informático viejo pero simple que aún es posible echar a andar desde la consola de sus máquinas. Analiza conceptos que no utilizamos (como los partidos fuertes), pero ofrece la posibilidad de verificar si el status quo y otras alternativas son vulnerables o invulnerables.
 
 
-<a id="org95cf274"></a>
+<a id="org4b59dfb"></a>
 
 ## Algunos recursos
 
@@ -80,14 +80,14 @@ Existe una herramienta, llamada [Winset calculator](https://github.com/emagar/ep
 
 -   Eisenkot descarta
 
-![img](./pics/no-unity.png "*Screenshot* del NYT 29nov2026")
+![img](./pics/no-unity.jpg "*Screenshot* del NYT 29nov2026")
 
 -   Anuncian posible gobierno pronto
 
 ![img](./pics/maybe.jpg "*Screenshot* del NYT 1dic2026")
 
 
-<a id="org0677aa0"></a>
+<a id="org8767d85"></a>
 
 # Examen parcial
 
@@ -105,7 +105,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   una conclusión que recapitule la investigación.
 
 
-<a id="org955fab7"></a>
+<a id="org1ce8219"></a>
 
 ## Consulte estos enlaces, tienen recursos útiles para investigar el caso
 
@@ -158,7 +158,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   <https://en.idi.org.il/israeli-elections-and-parties/elections/2022/>
 
 
-<a id="org38b2db3"></a>
+<a id="org66b40a3"></a>
 
 ## Algunos desarrollos relevantes
 
