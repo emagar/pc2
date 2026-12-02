@@ -1,11 +1,11 @@
-- [Examen final](#org9d2f9d2)
-  - [Tips para la presentación](#org2c6ce94)
-  - [Enunciado del trabajo final](#orgb757c3b)
-  - [Winset calculator](#org9df5793)
-  - [Algunos recursos](#org4b59dfb)
-- [Examen parcial](#org8767d85)
-  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#org1ce8219)
-  - [Algunos desarrollos relevantes](#org66b40a3)
+- [Examen final](#org95b8c83)
+  - [Tips para la presentación](#org159070b)
+  - [Enunciado del trabajo final](#org0b21136)
+  - [Winset calculator](#org72424ed)
+  - [Algunos recursos](#org6ee99b9)
+- [Examen parcial](#org971f7fc)
+  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#org3cb6ea8)
+  - [Algunos desarrollos relevantes](#orgf58ac38)
 
 **Trabajos parcial y final**
 
@@ -14,21 +14,21 @@
 La evaluación del curso será una investigación y un análisis de la elección general que Israel celebrará el 27 de octubre próximo. El examen parcial consistirá en la entrega de un reporte general de la elección de la 26a Knesset. El examen final será un análisis de la negociación para hacer el nuevo gobierno israelí.
 
 
-<a id="org9d2f9d2"></a>
+<a id="org95b8c83"></a>
 
 # Examen final
 
 Será el 12 de diciembre a las 11:30am cuando entregará un trabajo en equipo, hará una presentación en equipo, y hará una prueba escrita (como lo estipula el reglamento).
 
 
-<a id="org2c6ce94"></a>
+<a id="org159070b"></a>
 
 ## Tips para la presentación
 
 Encontrará recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips-emm.md) (y otras más [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg)).
 
 
-<a id="orgb757c3b"></a>
+<a id="org0b21136"></a>
 
 ## Enunciado del trabajo final
 
@@ -62,14 +62,14 @@ Laver y Shepsle ilustran esto con ejemplos de Alemania y de Irlanda. Lo anterior
 Con su reporte listo, prepararán una presentación de la conclusión de máximo 10 minutos. La presentación dará los elementos relevantes del contexto, justificará los supuestos, resumirá su análisis, y extraerá la importancia de su conclusión. Encontrarán recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg).
 
 
-<a id="org9df5793"></a>
+<a id="org72424ed"></a>
 
 ## Winset calculator
 
 Existe una herramienta, llamada [Winset calculator](https://github.com/emagar/ep3/tree/master/clases/03dem-parl/winsetCalc), para el análisis de escenarios en más de dos dimensiones. Está escrita en [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), un lenguaje informático viejo pero simple que aún es posible echar a andar desde la consola de sus máquinas. Analiza conceptos que no utilizamos (como los partidos fuertes), pero ofrece la posibilidad de verificar si el status quo y otras alternativas son vulnerables o invulnerables.
 
 
-<a id="org4b59dfb"></a>
+<a id="org6ee99b9"></a>
 
 ## Algunos recursos
 
@@ -86,8 +86,86 @@ Existe una herramienta, llamada [Winset calculator](https://github.com/emagar/ep
 
 ![img](./pics/maybe.jpg "*Screenshot* del NYT 1dic2026")
 
+-   Del NYT 2dic2026
 
-<a id="org8767d85"></a>
+**Two Elderly Israeli Rabbis May Decide if Netanyahu Is Ousted**
+
+*Gadi Eiskenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.*
+
+Dec. 2, 2026, 3:51 p.m. ET
+
+Gadi Eisenkot was tantalizingly close on Wednesday to ousting Prime Minister Benjamin Netanyahu, but the remaining ground seemed to be getting harder to cover by the hour.
+
+Whether Mr. Eisenkot, Israel’s former military chief, will ultimately get enough votes in Parliament to do so could now be determined by two nonagenarian rabbis in Israel’s ultra-Orthodox Jewish enclave of Bnei Brak.
+
+The two are Dov Lando, 96, a Poland-born leader of the Slabodka Yeshiva, or religious school, since the 1970s, and Moshe Hillel Hirsch, 90, born and raised in Brooklyn, who became co-head of the same yeshiva in the 1980s. Since 2023, the two, who live within a stone’s throw of one another and their yeshiva, have been seen as the leading lights of ultra-Orthodox Jewry in Israel.
+
+Together, they control the votes of four lawmakers from an ultra-Orthodox political party, which in turn could determine whether Mr. Eisenkot has the margin he needs in the 120-seat Parliament to become the next prime minister. And while hugely important issues of security and statecraft rest on the outcome, the rabbis are focused, almost entirely, on how it will affect their followers’ ability to study ancient Jewish texts undisturbed.
+
+To understand why, requires a bit of a tour through the twists and turns of modern parliamentary politics and centuries-old religious scholarship.
+
+Mr. Eisenkot is pushing to finalize the shape of a new governing coalition as fast as possible, inform Israel’s president that he has done so and bring it to a vote in Parliament.
+
+Mr. Netanyahu is hoping to derail Mr. Eisenkot or delay him long enough to pressure some of his supporters into defecting.
+
+To have a parliamentary majority, Mr. Eisenkot would need support from at least 61 lawmakers. But it is easier than that to form a governing coalition: He merely would need more lawmakers to vote for it than vote against it.
+
+The key holdup for Mr. Eisenkot is that he wants to ensure that he can get a majority of the votes cast by lawmakers from the parties that largely represent Israel’s Jewish population.
+
+That is because some of his prospective coalition partners have ruled out relying on support from Arab-led parties, though Arab lawmakers want as much as anyone to topple Mr. Netanyahu and his government.
+
+Mr. Eisenkot and his allies control 48 votes from Jewish parties. Mr. Netanyahu and his allies control 46. Uncommitted so far are the seven votes of the leading ultra-Orthodox Jewish faction, United Torah Judaism.
+
+Should U.T.J. oppose the new government, forcing Mr. Eisenkot to rely on Arab lawmakers’ support to win the vote in Parliament, some of his allies might jump ship. So Mr. Eisenkot is working to persuade that ultra-Orthodox faction to either support his new government or agree to abstain from the vote. Abstaining would still leave him with a 48-46 majority of votes from Jewish parties.
+
+The problem for Mr. Eisenkot is that, in exchange, U.T.J. wants the same thing it tried in vain for years to get from Mr. Netanyahu: a law cementing an exemption for ultra-Orthodox, or Haredi, young men from the military draft. That law would have to survive judicial review by Israel’s Supreme Court, which overturned a previous exemption in 2024.
+
+Ultra-Orthodox leaders want their young men to be able to study Torah uninterrupted in their yeshivas. These leaders also fear that military service will expose Haredi men to the wider world and tempt them into leaving behind their insular, religious way of life. Lacking an exemption now, young Haredi men are at risk of being arrested for draft dodging.
+
+But the exemption is seen as outrageous by most Israeli Jews, who perform military service — and who, because Israel has been at war, have spent much of their lives in reserve duty over the past several years. If Haredi young men complied and were conscripted, that would free up tens of thousands of reservists each year.
+
+All of Mr. Eisenkot’s key allies campaigned on promises to enforce Haredi conscription and prosecute draft dodgers. None of them, however, made it as central a promise as Naftali Bennett, a right-wing former prime minister expected to become finance minister in an Eisenkot government.
+
+On Wednesday, Mr. Bennett held a brief news conference to warn that he would not join a minority government that relied on support from the Joint List, one of two Arab parties. That left room for him to support a government that includes U.T.J.
+
+But he also repeated his complaint that Haredi Israelis were acting as though they were an independent country and said that his promise of a “service members’ revolution” that would require ultra-Orthodox men to serve was a promise he intended to keep. Mr. Bennett took no questions.
+
+The statement immediately drew fire from other lawmakers who suggested Mr. Bennett was trying to sink Mr. Eisenkot’s chances of becoming prime minister.
+
+Whatever Mr. Bennett’s motive may be, Mr. Eisenkot has said little yet about what he is proposing as a compromise to U.T.J., but has made clear that it would need to satisfy both the Israel Defense Forces and the Supreme Court.
+
+“There is a historic opportunity here to strengthen the I.D.F. while safeguarding the world of Torah study, which we must realize, and are genuinely attempting to do so,” he said. “Clearly, the issue of the conscription law cannot be resolved in a single week. Therefore, we are working on establishing agreements and core principles.”
+
+The negotiation has put a rare spotlight on U.T.J. and its component political factions, as well as the religious groups and leaders behind them.
+
+Broadly, U.T.J. is an alliance of two parties, each associated with a branch of the ultra-Orthodox world. Four of its seats are held by lawmakers from Degel Hatorah, representing the so-called Lithuanian or “yeshivish” community, which is considered more scholarly or intellectual, and the other three are held by Agudath Israel, the party representing the more mystical Hasidic community.
+
+The Agudath Israel lawmakers are divided over whether they could support Mr. Eisenkot.
+
+That leaves Degel Hatorah, with its four seats, to decide which way the U.T.J. alliance will go.
+
+And those four lawmakers take their guidance from Rabbis Lando and Hirsch, the most influential rabbis in the yeshiva world since their predecessor died in 2023.
+
+“In every other generation, there’s been one leader,” said Yair Ettinger, an Israeli journalist who covers the ultra-Orthodox world. “But this one has two.”
+
+Rabbi Lando is believed to have given up hope that Mr. Netanyahu would deliver on his repeated promises to enact a reliable draft exemption, Mr. Ettinger said, and would agree to abstain from a vote to form a government, allowing time to negotiate such a law with Mr. Eisenkot once he takes office.
+
+But Rabbi Hirsch is believed to want to vote yes or no, not abstain, and would support an Eisenkot government only after approving the terms of a draft exemption, Mr. Ettinger said.
+
+The idea that Rabbi Lando, in particular, could hold Israel’s future in his hands is drenched with irony. In a videotaped conversation with other rabbis that was said to have taken place during the Gaza war, he appeared to express regret over the very founding of the state of Israel.
+
+“I don’t know what would have happened at the founding of the state if there had been no state and they had established U.N. rule here instead,” he said in the recording, which was published in October by Israel’s Channel 12. “Things would have been excellent.” He added that Zionism had “brought disasters upon the Jewish people, material disasters, not just spiritual ones.”
+
+But Rabbi Lando appears to have embraced the idea that after decades of close alignment with Mr. Netanyahu, Haredi leaders should revert to playing a swing role in Parliament, delivering their support to whichever coalition makes them the better offer, Mr. Ettinger said.
+
+Gedalia Guttentag, the deputy editor of Mishpacha Magazine, an ultra-Orthodox publication, said that joining Mr. Eisenkot would be a huge shift for the Haredi community. It would require overcoming resistance from hard-line factions that reject the state’s authority over them and from more moderate factions that are deeply loyal to Mr. Netanyahu.
+
+But Mr. Guttentag said that frustration over the failure to enact a draft exemption was real and that the anxiety of Haredi parents that their sons could be arrested was palpable. So whatever Rabbis Lando and Hirsch decide is the best way to resolve the crisis would be broadly embraced.
+
+“Bottom line, they’ll get together at the front of the yeshiva after morning prayers, they’ll confer as they have for years, and they’ll come out with a decision,” he said.
+
+
+<a id="org971f7fc"></a>
 
 # Examen parcial
 
@@ -105,7 +183,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   una conclusión que recapitule la investigación.
 
 
-<a id="org1ce8219"></a>
+<a id="org3cb6ea8"></a>
 
 ## Consulte estos enlaces, tienen recursos útiles para investigar el caso
 
@@ -158,7 +236,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   <https://en.idi.org.il/israeli-elections-and-parties/elections/2022/>
 
 
-<a id="org66b40a3"></a>
+<a id="orgf58ac38"></a>
 
 ## Algunos desarrollos relevantes
 
