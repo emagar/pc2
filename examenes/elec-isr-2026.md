@@ -1,11 +1,11 @@
-- [Examen final](#org95b8c83)
-  - [Tips para la presentación](#org159070b)
-  - [Enunciado del trabajo final](#org0b21136)
-  - [Winset calculator](#org72424ed)
-  - [Algunos recursos](#org6ee99b9)
-- [Examen parcial](#org971f7fc)
-  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#org3cb6ea8)
-  - [Algunos desarrollos relevantes](#orgf58ac38)
+- [Examen final](#orgfccc460)
+  - [Tips para la presentación](#org495929c)
+  - [Enunciado del trabajo final](#orga00dfa4)
+  - [Winset calculator](#orgffff3b2)
+  - [Algunos recursos](#org9c1e8a1)
+- [Examen parcial](#org8c30d7f)
+  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#orgd30e703)
+  - [Algunos desarrollos relevantes](#org74806c3)
 
 **Trabajos parcial y final**
 
@@ -14,21 +14,21 @@
 La evaluación del curso será una investigación y un análisis de la elección general que Israel celebrará el 27 de octubre próximo. El examen parcial consistirá en la entrega de un reporte general de la elección de la 26a Knesset. El examen final será un análisis de la negociación para hacer el nuevo gobierno israelí.
 
 
-<a id="org95b8c83"></a>
+<a id="orgfccc460"></a>
 
 # Examen final
 
 Será el 12 de diciembre a las 11:30am cuando entregará un trabajo en equipo, hará una presentación en equipo, y hará una prueba escrita (como lo estipula el reglamento).
 
 
-<a id="org159070b"></a>
+<a id="org495929c"></a>
 
 ## Tips para la presentación
 
 Encontrará recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips-emm.md) (y otras más [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg)).
 
 
-<a id="org0b21136"></a>
+<a id="orga00dfa4"></a>
 
 ## Enunciado del trabajo final
 
@@ -62,14 +62,14 @@ Laver y Shepsle ilustran esto con ejemplos de Alemania y de Irlanda. Lo anterior
 Con su reporte listo, prepararán una presentación de la conclusión de máximo 10 minutos. La presentación dará los elementos relevantes del contexto, justificará los supuestos, resumirá su análisis, y extraerá la importancia de su conclusión. Encontrarán recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg).
 
 
-<a id="org72424ed"></a>
+<a id="orgffff3b2"></a>
 
 ## Winset calculator
 
 Existe una herramienta, llamada [Winset calculator](https://github.com/emagar/ep3/tree/master/clases/03dem-parl/winsetCalc), para el análisis de escenarios en más de dos dimensiones. Está escrita en [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), un lenguaje informático viejo pero simple que aún es posible echar a andar desde la consola de sus máquinas. Analiza conceptos que no utilizamos (como los partidos fuertes), pero ofrece la posibilidad de verificar si el status quo y otras alternativas son vulnerables o invulnerables.
 
 
-<a id="org6ee99b9"></a>
+<a id="org9c1e8a1"></a>
 
 ## Algunos recursos
 
@@ -165,7 +165,7 @@ But Mr. Guttentag said that frustration over the failure to enact a draft exempt
 “Bottom line, they’ll get together at the front of the yeshiva after morning prayers, they’ll confer as they have for years, and they’ll come out with a decision,” he said.
 
 
-<a id="org971f7fc"></a>
+<a id="org8c30d7f"></a>
 
 # Examen parcial
 
@@ -183,7 +183,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   una conclusión que recapitule la investigación.
 
 
-<a id="org3cb6ea8"></a>
+<a id="orgd30e703"></a>
 
 ## Consulte estos enlaces, tienen recursos útiles para investigar el caso
 
@@ -236,7 +236,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   <https://en.idi.org.il/israeli-elections-and-parties/elections/2022/>
 
 
-<a id="orgf58ac38"></a>
+<a id="org74806c3"></a>
 
 ## Algunos desarrollos relevantes
 
