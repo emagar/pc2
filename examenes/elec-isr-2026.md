@@ -1,53 +1,55 @@
-- [Examen final](#orgfccc460)
-  - [Tips para la presentación](#org495929c)
-  - [Enunciado del trabajo final](#orga00dfa4)
-  - [Winset calculator](#orgffff3b2)
-  - [Algunos recursos](#org9c1e8a1)
-- [Examen parcial](#org8c30d7f)
-  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#orgd30e703)
-  - [Algunos desarrollos relevantes](#org74806c3)
+- [Examen final](#org03c1fa1)
+  - [Tips para la presentación](#org20d63e0)
+  - [Enunciado del trabajo final](#org86827f4)
+  - [Winset calculator](#orgd093cdf)
+  - [Algunos recursos](#orgbe78b01)
+- [Examen parcial](#org8ee7ca6)
+  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#orgfb919ff)
+  - [Algunos desarrollos relevantes](#orgc453191)
 
 **Trabajos parcial y final**
 
-(Actualizado ~~1oct2026~~ 19nov2026)
+(Actualizado ~~1oct2026~~ ~~19nov2026~~ 5dic2026)
 
 La evaluación del curso será una investigación y un análisis de la elección general que Israel celebrará el 27 de octubre próximo. El examen parcial consistirá en la entrega de un reporte general de la elección de la 26a Knesset. El examen final será un análisis de la negociación para hacer el nuevo gobierno israelí.
 
 
-<a id="orgfccc460"></a>
+<a id="org03c1fa1"></a>
 
 # Examen final
 
 Será el 12 de diciembre a las 11:30am cuando entregará un trabajo en equipo, hará una presentación en equipo, y hará una prueba escrita (como lo estipula el reglamento).
 
 
-<a id="org495929c"></a>
+<a id="org20d63e0"></a>
 
 ## Tips para la presentación
 
 Encontrará recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips-emm.md) (y otras más [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg)).
 
 
-<a id="orga00dfa4"></a>
+<a id="org86827f4"></a>
 
 ## Enunciado del trabajo final
 
 Su trabajo consiste en usar el modelo de **Laver y Shepsle**, que vimos en clase, para analizar la formación del nuevo gobierno de Israel a partir de la distribución de escaños en la 26<sup>a</sup> Knesset y predecir un resultado. Los escaños se distribuyeron entren 11 listas del siguiente modo.
 
-| Lista            | Líder     | Socios | Status | Escaños |
-|---------------- |--------- |------ |------ |------- |
-| Likud            | Netanyahu | A      | gob    | 22.5    |
-| Yashar           | Eisenkot  | B      | opos   | 17.5    |
-| Together         | Bennett   | C      | opos   | 10.0    |
-| Joint List       | Jabareen  | D      | árabe  | 9.2     |
-| Democrats        | Golan     | B      | opos   | 6.7     |
-| Yisrael Beiteinu | Lieberman | C      | opos   | 5.8     |
-| Ra'am            | Abbas     | D      | árabe  | 6.7     |
-| Otzma Yehudit    | Ben-Gvir  | ---    | gob    | 5.8     |
-| UTJ              | Asher     | E      | gob    | 5.8     |
-| Shas             | Deri      | E      | gob    | 5.0     |
-| RZP–Zehut        | Smotrich  | A      | gob    | 5.0     |
-| Total            |           |        |        | 100     |
+| Lista            | Líder     | Socios | Status | Escaños | 5dic2026\` |
+|---------------- |--------- |------ |------ |------- |---------- |
+| Likud            | Netanyahu | A      | gob    | 22.5    | no         |
+| Yashar           | Eisenkot  | B      | opos   | 17.5    | sí         |
+| Together         | Bennett   | C      | opos   | 10.0    | sí (-1)    |
+| Joint List       | Jabareen  | D      | árabe  | 9.2     | abstención |
+| Democrats        | Golan     | B      | opos   | 6.7     | sí         |
+| Yisrael Beiteinu | Lieberman | C      | opos   | 5.8     | sí         |
+| Ra'am            | Abbas     | D      | árabe  | 6.7     | abstención |
+| Otzma Yehudit    | Ben-Gvir  | ---    | gob    | 5.8     | no         |
+| UTJ              | Asher     | E      | gob    | 5.8     | ?          |
+| Shas             | Deri      | E      | gob    | 5.0     | no         |
+| RZP–Zehut        | Smotrich  | A      | gob    | 5.0     | no         |
+| Total            |           |        |        | 100     |            |
+
+**Ojo (5dic)** Eisenkot parece estar consiguiendo que las listas en la columna de la derecha formen un gobierno, con el voto de una de las listas árabes (aunque sin cartera) y la abstención de la otra. Podría también recibir el voto de UTJ, una de las listas ultraortodoxas&#x2014;éstos anunciarán su voto al concluir el shabat (sábado en la noche).
 
 No evaluaré si su predicción se cumple o no. Evaluaré cómo analizan la disputa electoral y la negociación política que ha estado ocurriendo desde la elección general. Para ello, tendrán que adaptar los supuestos simplificadores del modelo de Laver y Shepsle al caso israelí. Los pasos generales son los siguientes, cada uno con su debida justificación para que refleje el caso israelí:
 
@@ -62,14 +64,14 @@ Laver y Shepsle ilustran esto con ejemplos de Alemania y de Irlanda. Lo anterior
 Con su reporte listo, prepararán una presentación de la conclusión de máximo 10 minutos. La presentación dará los elementos relevantes del contexto, justificará los supuestos, resumirá su análisis, y extraerá la importancia de su conclusión. Encontrarán recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg).
 
 
-<a id="orgffff3b2"></a>
+<a id="orgd093cdf"></a>
 
 ## Winset calculator
 
 Existe una herramienta, llamada [Winset calculator](https://github.com/emagar/ep3/tree/master/clases/03dem-parl/winsetCalc), para el análisis de escenarios en más de dos dimensiones. Está escrita en [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), un lenguaje informático viejo pero simple que aún es posible echar a andar desde la consola de sus máquinas. Analiza conceptos que no utilizamos (como los partidos fuertes), pero ofrece la posibilidad de verificar si el status quo y otras alternativas son vulnerables o invulnerables.
 
 
-<a id="org9c1e8a1"></a>
+<a id="orgbe78b01"></a>
 
 ## Algunos recursos
 
@@ -165,7 +167,7 @@ But Mr. Guttentag said that frustration over the failure to enact a draft exempt
 “Bottom line, they’ll get together at the front of the yeshiva after morning prayers, they’ll confer as they have for years, and they’ll come out with a decision,” he said.
 
 
-<a id="org8c30d7f"></a>
+<a id="org8ee7ca6"></a>
 
 # Examen parcial
 
@@ -183,7 +185,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   una conclusión que recapitule la investigación.
 
 
-<a id="orgd30e703"></a>
+<a id="orgfb919ff"></a>
 
 ## Consulte estos enlaces, tienen recursos útiles para investigar el caso
 
@@ -236,7 +238,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   <https://en.idi.org.il/israeli-elections-and-parties/elections/2022/>
 
 
-<a id="org74806c3"></a>
+<a id="orgc453191"></a>
 
 ## Algunos desarrollos relevantes
 
