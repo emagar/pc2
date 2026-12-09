@@ -1,11 +1,11 @@
-- [Examen final](#org8e90be8)
-  - [Tips para la presentación](#org9fadd83)
-  - [Enunciado del trabajo final](#orgdacb0cc)
-  - [Winset calculator](#org68a6ab3)
-  - [Algunos recursos](#orgd2039c5)
-- [Examen parcial](#org57cd0b8)
-  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#orge1f867f)
-  - [Algunos desarrollos relevantes](#orga780557)
+- [Examen final](#org6a87a9c)
+  - [Tips para la presentación](#org3cc50f0)
+  - [Enunciado del trabajo final](#org792a471)
+  - [Winset calculator](#orgc3d714c)
+  - [Algunos recursos](#org7c0fc94)
+- [Examen parcial](#org91bb774)
+  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#org0b57951)
+  - [Algunos desarrollos relevantes](#orgd4d4a66)
 
 **Trabajos parcial y final**
 
@@ -14,21 +14,21 @@
 La evaluación del curso será una investigación y un análisis de la elección general que Israel celebrará el 27 de octubre próximo. El examen parcial consistirá en la entrega de un reporte general de la elección de la 26a Knesset. El examen final será un análisis de la negociación para hacer el nuevo gobierno israelí.
 
 
-<a id="org8e90be8"></a>
+<a id="org6a87a9c"></a>
 
 # Examen final
 
 Será el 12 de diciembre a las 11:30am cuando entregará un trabajo en equipo, hará una presentación en equipo, y hará una prueba escrita (como lo estipula el reglamento).
 
 
-<a id="org9fadd83"></a>
+<a id="org3cc50f0"></a>
 
 ## Tips para la presentación
 
 Encontrará recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips-emm.md) (y otras más [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg)).
 
 
-<a id="orgdacb0cc"></a>
+<a id="org792a471"></a>
 
 ## Enunciado del trabajo final
 
@@ -64,14 +64,14 @@ Laver y Shepsle ilustran esto con ejemplos de Alemania y de Irlanda. Lo anterior
 Con su reporte listo, prepararán una presentación de la conclusión de máximo 10 minutos. La presentación dará los elementos relevantes del contexto, justificará los supuestos, resumirá su análisis, y extraerá la importancia de su conclusión. Encontrarán recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg).
 
 
-<a id="org68a6ab3"></a>
+<a id="orgc3d714c"></a>
 
 ## Winset calculator
 
 Existe una herramienta, llamada [Winset calculator](https://github.com/emagar/ep3/tree/master/clases/03dem-parl/winsetCalc), para el análisis de escenarios en más de dos dimensiones. Está escrita en [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), un lenguaje informático viejo pero simple que aún es posible echar a andar desde la consola de sus máquinas. Analiza conceptos que no utilizamos (como los partidos fuertes), pero ofrece la posibilidad de verificar si el status quo y otras alternativas son vulnerables o invulnerables.
 
 
-<a id="orgd2039c5"></a>
+<a id="org7c0fc94"></a>
 
 ## Algunos recursos
 
@@ -224,7 +224,56 @@ Eisenkot’s problem is that keeping all three groups on board will require him 
 © 2026 The Israel Polling Report 548 Market Street PMB 72296, San Francisco, CA 94104
 
 
-<a id="org57cd0b8"></a>
+### Sesión especial de la Knesset el jueves 10dic2026
+
+**Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu**
+
+*Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.*
+
+David M. Halbfinger By David M. Halbfinger Reporting from Jerusalem
+
+NYT, Dec. 9, 2026 Updated 8:38 a.m. ET
+
+Gadi Eisenkot, the Israeli opposition leader, signed a critical coalition deal with an ultra-Orthodox Jewish political party on Wednesday, clearing the way for him to drive Prime Minister Benjamin Netanyahu from power after four of the most traumatic and divisive years in Israel’s history.
+
+Mr. Eisenkot has scheduled a vote in Parliament on Thursday on forming a new government.
+
+The stage is now set for the culmination of more than a month of intense negotiations, and acrimonious infighting, after an election on Oct. 27 failed to give either Mr. Eisenkot, a former Israeli military chief, or Mr. Netanyahu, the country’s longest-serving prime minister, a clear victory.
+
+On Wednesday morning, the new speaker of the Israeli Parliament, Matan Kahana, who is a member of Mr. Eisenkot’s party, called a special session for Thursday afternoon to vote on the new government.
+
+By midafternoon, Mr. Eisenkot’s party said that it had signed a hard-won coalition agreement with United Torah Judaism, or U.T.J., an ultra-Orthodox Jewish political faction that holds seven seats in Parliament.
+
+That would allow Mr. Eisenkot to say that a majority of Jewish lawmakers supported the new government — a key condition for some of his allies, who have said that the coalition should not be propped up by Israel’s Arab-led parties, which secured a record number of seats in the October election.
+
+Want to stay updated on what’s happening in Israel? Sign up for Your Places: Global Update, and we’ll send our latest coverage to your inbox. It was unclear, however, if Mr. Eisenkot could count on support from all the lawmakers in his own Yashar party. On Tuesday, one of them, Chili Tropper, who had been expected to become minister of education in the new government, resigned from Parliament.
+
+It was widely reported that Mr. Tropper objected to the deal Mr. Eisenkot was making with U.T.J. and to the likelihood that the new government would also rely on support from the Arab-led parties.
+
+Mr. Tropper’s replacement in Parliament, a disabled veteran named Nir Hajbi, was expected to be sworn in just before the vote on the new government on Thursday. But a few other members of Yashar and of another party in Mr. Eisenkot’s bloc were also believed to be wavering.
+
+The agreement with United Torah Judaism, which was expected to be made public later, is said to allow full-time Torah students to continue to avoid military service, a central demand of the ultra-Orthodox party. A decades-old draft exemption was overturned by the Israeli Supreme Court in 2024, but ultra-Orthodox leaders have been pushing to legislate a new one.
+
+U.T.J. also pressed to maintain a longstanding autonomy in how the ultra-Orthodox community runs its schools and to preserve the so-called status quo on matters of religion and state, such as the ban on civil marriages in Israel and limits on public transportation on the Sabbath.
+
+“As part of the coalition agreement, we insisted on the three fundamental principles we had set forth from the very beginning,” a U.T.J. statement said. “Regulating the status of yeshiva students and Torah students, ensuring the independence of ultra-Orthodox education, and maintaining the status quo regarding religion and state.”
+
+That tens of thousands of ultra-Orthodox men dodge the draft has outraged many Israelis, particularly during the height of the Gaza war, when reservists served long tours of active duty.
+
+The rules on drafting were a big campaign issue during the election in October, when many political candidates in the anti-Netanyahu camp, including Mr. Eisenkot, pledged to compel the ultra-Orthodox to share the burden of military service. The election results left that camp without enough votes in Parliament to achieve all their goals on their own, forcing Mr. Eisenkot to compromise by taking on partners who oppose some of those goals.
+
+Mr. Eisenkot has prioritized removing Mr. Netanyahu over the conscription issue, but has promised to pass a draft exemption law that would satisfy not only the U.T.J. but also the army and that would clear a judicial review by the Supreme Court. That could prove an impossible task, though he and U.T.J. are effectively kicking the can down the road while they team up to drive Mr. Netanyahu from office.
+
+By contrast, even before forming a government, Mr. Eisenkot has moved quickly to begin fulfilling other major campaign promises through the legislative process. On Wednesday, lawmakers voted to repeal a 2025 law that allowed for more political influence over judicial appointments.
+
+Critics saw the law, which was a pillar of Mr. Netanyahu’s broader plan to overhaul the judiciary, as an affront to Israeli democracy because the courts often provide the only check on government power.
+
+Corrected on Dec. 9, 2026: An earlier version of this article misstated the surname of an Israeli politician. He is Nir Hajbi, not Hajmi. We acknowledge mistakes in our reporting with corrections. If you spot an error, please let us know at corrections@nytimes.com.Learn more.
+
+David M. Halbfinger is The Times’s Jerusalem bureau chief, leading coverage of Israel, Gaza and the West Bank. He also held that post from 2017 to 2021. He was the politics editor from 2021 to 2025.
+
+
+<a id="org91bb774"></a>
 
 # Examen parcial
 
@@ -242,7 +291,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   una conclusión que recapitule la investigación.
 
 
-<a id="orge1f867f"></a>
+<a id="org0b57951"></a>
 
 ## Consulte estos enlaces, tienen recursos útiles para investigar el caso
 
@@ -295,7 +344,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   <https://en.idi.org.il/israeli-elections-and-parties/elections/2022/>
 
 
-<a id="orga780557"></a>
+<a id="orgd4d4a66"></a>
 
 ## Algunos desarrollos relevantes
 
