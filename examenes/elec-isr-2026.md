@@ -1,11 +1,11 @@
-- [Examen final](#orgd173539)
-  - [Tips para la presentación](#orge37ca65)
-  - [Enunciado del trabajo final](#orgf7639d6)
-  - [Winset calculator](#orge37485f)
-  - [Algunos recursos](#orgb8d6194)
-- [Examen parcial](#org04ddcce)
-  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#org717354c)
-  - [Algunos desarrollos relevantes](#org4139eac)
+- [Examen final](#org96c2099)
+  - [Tips para la presentación](#orga9c505e)
+  - [Enunciado del trabajo final](#orgc1f247f)
+  - [Winset calculator](#org06cf59a)
+  - [Algunos recursos (reverso cronológico)](#orga4c5ab6)
+- [Examen parcial](#orgeedffd8)
+  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#orgf22e17e)
+  - [Algunos desarrollos relevantes](#org996cb35)
 
 **Trabajos parcial y final**
 
@@ -14,21 +14,21 @@
 La evaluación del curso será una investigación y un análisis de la elección general que Israel celebrará el 27 de octubre próximo. El examen parcial consistirá en la entrega de un reporte general de la elección de la 26a Knesset. El examen final será un análisis de la negociación para hacer el nuevo gobierno israelí.
 
 
-<a id="orgd173539"></a>
+<a id="org96c2099"></a>
 
 # Examen final
 
 Será el 12 de diciembre a las 11:30am cuando entregará un trabajo en equipo, hará una presentación en equipo, y hará una prueba escrita (como lo estipula el reglamento).
 
 
-<a id="orge37ca65"></a>
+<a id="orga9c505e"></a>
 
 ## Tips para la presentación
 
 Encontrará recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips-emm.md) (y otras más [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg)).
 
 
-<a id="orgf7639d6"></a>
+<a id="orgc1f247f"></a>
 
 ## Enunciado del trabajo final
 
@@ -64,34 +64,126 @@ Laver y Shepsle ilustran esto con ejemplos de Alemania y de Irlanda. Lo anterior
 Con su reporte listo, prepararán una presentación de la conclusión de máximo 10 minutos. La presentación dará los elementos relevantes del contexto, justificará los supuestos, resumirá su análisis, y extraerá la importancia de su conclusión. Encontrarán recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg).
 
 
-<a id="orge37485f"></a>
+<a id="org06cf59a"></a>
 
 ## Winset calculator
 
 Existe una herramienta, llamada [Winset calculator](https://github.com/emagar/ep3/tree/master/clases/03dem-parl/winsetCalc), para el análisis de escenarios en más de dos dimensiones. Está escrita en [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), un lenguaje informático viejo pero simple que aún es posible echar a andar desde la consola de sus máquinas. Analiza conceptos que no utilizamos (como los partidos fuertes), pero ofrece la posibilidad de verificar si el status quo y otras alternativas son vulnerables o invulnerables.
 
 
-<a id="orgb8d6194"></a>
+<a id="orga4c5ab6"></a>
 
-## Algunos recursos
-
-
-### Artículo del *New York Times* del 17nov2026 sobre la elección del nuevo *Speaker* de la 26a Knesset [aquí](./prensa/speaker-nyt-17nov2026.md).
+## Algunos recursos (reverso cronológico)
 
 
-### ¿Tentación o patadas de ahogado?
+### Hay gobierno nuevo
 
-![img](./pics/nyt28nov2026.png "*Screenshot* del NYT 28nov2026")
-
-
-### Eisenkot descarta
-
-![img](./pics/no-unity.jpg "*Screenshot* del NYT 29nov2026")
+![img](./pics/posible.png)
 
 
-### Anuncian posible gobierno pronto
+### 10dic2026 13:45 (hora CDMX)
 
-![img](./pics/maybe.jpg "*Screenshot* del NYT 1dic2026")
+![img](./pics/rollcall.png)
+
+
+### Sesión especial de la Knesset el jueves 10dic2026
+
+**Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu**
+
+*Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.*
+
+David M. Halbfinger By David M. Halbfinger Reporting from Jerusalem
+
+NYT, Dec. 9, 2026 Updated 8:38 a.m. ET
+
+Gadi Eisenkot, the Israeli opposition leader, signed a critical coalition deal with an ultra-Orthodox Jewish political party on Wednesday, clearing the way for him to drive Prime Minister Benjamin Netanyahu from power after four of the most traumatic and divisive years in Israel’s history.
+
+Mr. Eisenkot has scheduled a vote in Parliament on Thursday on forming a new government.
+
+The stage is now set for the culmination of more than a month of intense negotiations, and acrimonious infighting, after an election on Oct. 27 failed to give either Mr. Eisenkot, a former Israeli military chief, or Mr. Netanyahu, the country’s longest-serving prime minister, a clear victory.
+
+On Wednesday morning, the new speaker of the Israeli Parliament, Matan Kahana, who is a member of Mr. Eisenkot’s party, called a special session for Thursday afternoon to vote on the new government.
+
+By midafternoon, Mr. Eisenkot’s party said that it had signed a hard-won coalition agreement with United Torah Judaism, or U.T.J., an ultra-Orthodox Jewish political faction that holds seven seats in Parliament.
+
+That would allow Mr. Eisenkot to say that a majority of Jewish lawmakers supported the new government — a key condition for some of his allies, who have said that the coalition should not be propped up by Israel’s Arab-led parties, which secured a record number of seats in the October election.
+
+Want to stay updated on what’s happening in Israel? Sign up for Your Places: Global Update, and we’ll send our latest coverage to your inbox. It was unclear, however, if Mr. Eisenkot could count on support from all the lawmakers in his own Yashar party. On Tuesday, one of them, Chili Tropper, who had been expected to become minister of education in the new government, resigned from Parliament.
+
+It was widely reported that Mr. Tropper objected to the deal Mr. Eisenkot was making with U.T.J. and to the likelihood that the new government would also rely on support from the Arab-led parties.
+
+Mr. Tropper’s replacement in Parliament, a disabled veteran named Nir Hajbi, was expected to be sworn in just before the vote on the new government on Thursday. But a few other members of Yashar and of another party in Mr. Eisenkot’s bloc were also believed to be wavering.
+
+The agreement with United Torah Judaism, which was expected to be made public later, is said to allow full-time Torah students to continue to avoid military service, a central demand of the ultra-Orthodox party. A decades-old draft exemption was overturned by the Israeli Supreme Court in 2024, but ultra-Orthodox leaders have been pushing to legislate a new one.
+
+U.T.J. also pressed to maintain a longstanding autonomy in how the ultra-Orthodox community runs its schools and to preserve the so-called status quo on matters of religion and state, such as the ban on civil marriages in Israel and limits on public transportation on the Sabbath.
+
+“As part of the coalition agreement, we insisted on the three fundamental principles we had set forth from the very beginning,” a U.T.J. statement said. “Regulating the status of yeshiva students and Torah students, ensuring the independence of ultra-Orthodox education, and maintaining the status quo regarding religion and state.”
+
+That tens of thousands of ultra-Orthodox men dodge the draft has outraged many Israelis, particularly during the height of the Gaza war, when reservists served long tours of active duty.
+
+The rules on drafting were a big campaign issue during the election in October, when many political candidates in the anti-Netanyahu camp, including Mr. Eisenkot, pledged to compel the ultra-Orthodox to share the burden of military service. The election results left that camp without enough votes in Parliament to achieve all their goals on their own, forcing Mr. Eisenkot to compromise by taking on partners who oppose some of those goals.
+
+Mr. Eisenkot has prioritized removing Mr. Netanyahu over the conscription issue, but has promised to pass a draft exemption law that would satisfy not only the U.T.J. but also the army and that would clear a judicial review by the Supreme Court. That could prove an impossible task, though he and U.T.J. are effectively kicking the can down the road while they team up to drive Mr. Netanyahu from office.
+
+By contrast, even before forming a government, Mr. Eisenkot has moved quickly to begin fulfilling other major campaign promises through the legislative process. On Wednesday, lawmakers voted to repeal a 2025 law that allowed for more political influence over judicial appointments.
+
+Critics saw the law, which was a pillar of Mr. Netanyahu’s broader plan to overhaul the judiciary, as an affront to Israeli democracy because the courts often provide the only check on government power.
+
+Corrected on Dec. 9, 2026: An earlier version of this article misstated the surname of an Israeli politician. He is Nir Hajbi, not Hajmi. We acknowledge mistakes in our reporting with corrections. If you spot an error, please let us know at corrections@nytimes.com.Learn more.
+
+David M. Halbfinger is The Times’s Jerusalem bureau chief, leading coverage of Israel, Gaza and the West Bank. He also held that post from 2017 to 2021. He was the politics editor from 2021 to 2025.
+
+
+### De The Israel Polling Report <israelects@substack.com>
+
+**The Art of the Coalition Deal**
+
+Eisenkot appears to have a path to power. The harder question is whether his coalition can survive
+
+Israel Elects Deep Dive Dec 6
+
+Today, hours before his mandate to form a government expired, Gadi Eisenkot informed the president that he has the necessary numbers to get it done. He now has a week to present his proposed government to the Knesset and win its approval.
+
+We already have a pretty good idea of what that government would look like, at least initially. Its makeup reflects each coalition partner’s bargaining position rather than its electoral strength – that is, the parties that extracted the most valuable portfolios aren’t the ones that won the most seats, but those that were the most willing to walk away.
+
+Yisrael Beteinu ran a campaign centered around Haredi conscription. Its leader, Avigdor Lieberman, reversed course post-election and announced his willingness to go into government with the Haredim, but not with Ra’am and Joint List. Despite having just 7 MKs, Lieberman parlayed his reputation for stubbornness into two high-level portfolios, Defense and Justice, as well as the Ministry for Aliya and Integration.
+
+Together, before falling apart, was also able to secure a steep price from Eisenkot. Yesh Atid’s share includes the Foreign Ministry as well as three minor ministries (Environment, Tourism, and Liason Between Government & Knesset). In total, Yesh Atid – a party with 5 MKs – gets three ministries and another deputy minister.
+
+Together’s six rebels – who are defecting to Yashar - are also well-rewarded. Each of them either gets a ministry, deputy ministry, or a senior Knesset committee role. In all, they get the Finance (very senior, but also politically toxic), Health, and Transport portfolios.
+
+The Democrats get fairly little, despite having more seats than any other of Eisenkot’s junior coalition partners. The Democrats were willing to get rid of Bibi at any cost, and Eisenkot knew it. As a result, the Democrats failed to secure the Justice and Educations portfolios they sought. Instead, they had to settle for just one senior portfolio – Internal Security – as well as the minor portfolios of Labor & Welfare, Communications, and Culture & Sport.
+
+Housing and Interior are currently reserved for UTJ and Shas – should they agree to join, while Ra’am could end up with a couple of ministries as well.
+
+Does Eisenkot Have the Numbers?
+
+Eisenkot has multiple paths to getting his government sworn in.
+
+On paper, he has 47 MKs supporting him, compared to 46 Netanyahu Bloc MKs who would vote against his government. Bennett probably won’t vote for an Eisenkot government but is unlikely to vote it down either.
+
+UTJ’s 7 MKs are a wildcard, at least for now. Ra’am’s 8 MKs are willing to support Eisenkot. The Joint List’s three factions have their various demands, but all could be relied on to abstain at the very least.
+
+Eisenkot’s path to government is complicated by the handful of MKs within his own bloc who are uncomfortable with the idea of a minority government. It is not entirely clear what level of discomfort would induce each of them to vote it down, but alliances with UTJ, Ra’am, or the Joint List can only increase that discomfort.
+
+Although the arithmetic is tricky, Eisenkot probably has the numbers to make it work somehow. If he could get UTJ on board, its seven MKs should be enough to outvote any rebels. And if UTJ refuses to join, Ra’am and the Joint List could give him the numbers he needs to win the initial vote.
+
+The more interesting question is what comes next.
+
+Can the Government Survive?
+
+Barring any late drama, Eisenkot’s fate would depend on his ability to balance three different groups.
+
+1.  UTJ. Eisenkot has promised the Haredim everything they could have asked for. He capitulated so thoroughly on the draft issue, he’s now offering an arrangement that’s even more generous than what the outgoing Netanyahu government was willing to offer. Those concessions are far too generous to make it past the Supreme Court. And so it is only a matter of time until UTJ gets frustrated.
+
+2.  The Arab parties. Both Ra’am and the Joint List want to see Netanyahu gone, but security tensions and flare-ups are always liable to strain their relations with Eisenkot.
+
+3.  MKs within Eisenkot’s bloc who are frustrated at the concessions he’d have to make to the first two groups, particularly when it comes to the Haredi draft bill and national security.
+
+Eisenkot’s problem is that keeping all three groups on board will require him to make concessions to one that risk alienating another. He could afford to disappoint each group from time to time, but he needs to keep enough of them on board to win every confidence vote and pass a budget over the next few years. The same compromises that could get his government sworn in could ultimately make it very difficult to govern.
+
+© 2026 The Israel Polling Report 548 Market Street PMB 72296, San Francisco, CA 94104
 
 
 ### Del NYT 2dic2026
@@ -173,117 +265,25 @@ But Mr. Guttentag said that frustration over the failure to enact a draft exempt
 “Bottom line, they’ll get together at the front of the yeshiva after morning prayers, they’ll confer as they have for years, and they’ll come out with a decision,” he said.
 
 
-### De The Israel Polling Report <israelects@substack.com>
+### Anuncian posible gobierno pronto
 
-**The Art of the Coalition Deal**
-
-Eisenkot appears to have a path to power. The harder question is whether his coalition can survive
-
-Israel Elects Deep Dive Dec 6
-
-Today, hours before his mandate to form a government expired, Gadi Eisenkot informed the president that he has the necessary numbers to get it done. He now has a week to present his proposed government to the Knesset and win its approval.
-
-We already have a pretty good idea of what that government would look like, at least initially. Its makeup reflects each coalition partner’s bargaining position rather than its electoral strength – that is, the parties that extracted the most valuable portfolios aren’t the ones that won the most seats, but those that were the most willing to walk away.
-
-Yisrael Beteinu ran a campaign centered around Haredi conscription. Its leader, Avigdor Lieberman, reversed course post-election and announced his willingness to go into government with the Haredim, but not with Ra’am and Joint List. Despite having just 7 MKs, Lieberman parlayed his reputation for stubbornness into two high-level portfolios, Defense and Justice, as well as the Ministry for Aliya and Integration.
-
-Together, before falling apart, was also able to secure a steep price from Eisenkot. Yesh Atid’s share includes the Foreign Ministry as well as three minor ministries (Environment, Tourism, and Liason Between Government & Knesset). In total, Yesh Atid – a party with 5 MKs – gets three ministries and another deputy minister.
-
-Together’s six rebels – who are defecting to Yashar - are also well-rewarded. Each of them either gets a ministry, deputy ministry, or a senior Knesset committee role. In all, they get the Finance (very senior, but also politically toxic), Health, and Transport portfolios.
-
-The Democrats get fairly little, despite having more seats than any other of Eisenkot’s junior coalition partners. The Democrats were willing to get rid of Bibi at any cost, and Eisenkot knew it. As a result, the Democrats failed to secure the Justice and Educations portfolios they sought. Instead, they had to settle for just one senior portfolio – Internal Security – as well as the minor portfolios of Labor & Welfare, Communications, and Culture & Sport.
-
-Housing and Interior are currently reserved for UTJ and Shas – should they agree to join, while Ra’am could end up with a couple of ministries as well.
-
-Does Eisenkot Have the Numbers?
-
-Eisenkot has multiple paths to getting his government sworn in.
-
-On paper, he has 47 MKs supporting him, compared to 46 Netanyahu Bloc MKs who would vote against his government. Bennett probably won’t vote for an Eisenkot government but is unlikely to vote it down either.
-
-UTJ’s 7 MKs are a wildcard, at least for now. Ra’am’s 8 MKs are willing to support Eisenkot. The Joint List’s three factions have their various demands, but all could be relied on to abstain at the very least.
-
-Eisenkot’s path to government is complicated by the handful of MKs within his own bloc who are uncomfortable with the idea of a minority government. It is not entirely clear what level of discomfort would induce each of them to vote it down, but alliances with UTJ, Ra’am, or the Joint List can only increase that discomfort.
-
-Although the arithmetic is tricky, Eisenkot probably has the numbers to make it work somehow. If he could get UTJ on board, its seven MKs should be enough to outvote any rebels. And if UTJ refuses to join, Ra’am and the Joint List could give him the numbers he needs to win the initial vote.
-
-The more interesting question is what comes next.
-
-Can the Government Survive?
-
-Barring any late drama, Eisenkot’s fate would depend on his ability to balance three different groups.
-
-1.  UTJ. Eisenkot has promised the Haredim everything they could have asked for. He capitulated so thoroughly on the draft issue, he’s now offering an arrangement that’s even more generous than what the outgoing Netanyahu government was willing to offer. Those concessions are far too generous to make it past the Supreme Court. And so it is only a matter of time until UTJ gets frustrated.
-
-2.  The Arab parties. Both Ra’am and the Joint List want to see Netanyahu gone, but security tensions and flare-ups are always liable to strain their relations with Eisenkot.
-
-3.  MKs within Eisenkot’s bloc who are frustrated at the concessions he’d have to make to the first two groups, particularly when it comes to the Haredi draft bill and national security.
-
-Eisenkot’s problem is that keeping all three groups on board will require him to make concessions to one that risk alienating another. He could afford to disappoint each group from time to time, but he needs to keep enough of them on board to win every confidence vote and pass a budget over the next few years. The same compromises that could get his government sworn in could ultimately make it very difficult to govern.
-
-© 2026 The Israel Polling Report 548 Market Street PMB 72296, San Francisco, CA 94104
+![img](./pics/maybe.jpg "*Screenshot* del NYT 1dic2026")
 
 
-### Sesión especial de la Knesset el jueves 10dic2026
+### Eisenkot descarta
 
-**Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu**
-
-*Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.*
-
-David M. Halbfinger By David M. Halbfinger Reporting from Jerusalem
-
-NYT, Dec. 9, 2026 Updated 8:38 a.m. ET
-
-Gadi Eisenkot, the Israeli opposition leader, signed a critical coalition deal with an ultra-Orthodox Jewish political party on Wednesday, clearing the way for him to drive Prime Minister Benjamin Netanyahu from power after four of the most traumatic and divisive years in Israel’s history.
-
-Mr. Eisenkot has scheduled a vote in Parliament on Thursday on forming a new government.
-
-The stage is now set for the culmination of more than a month of intense negotiations, and acrimonious infighting, after an election on Oct. 27 failed to give either Mr. Eisenkot, a former Israeli military chief, or Mr. Netanyahu, the country’s longest-serving prime minister, a clear victory.
-
-On Wednesday morning, the new speaker of the Israeli Parliament, Matan Kahana, who is a member of Mr. Eisenkot’s party, called a special session for Thursday afternoon to vote on the new government.
-
-By midafternoon, Mr. Eisenkot’s party said that it had signed a hard-won coalition agreement with United Torah Judaism, or U.T.J., an ultra-Orthodox Jewish political faction that holds seven seats in Parliament.
-
-That would allow Mr. Eisenkot to say that a majority of Jewish lawmakers supported the new government — a key condition for some of his allies, who have said that the coalition should not be propped up by Israel’s Arab-led parties, which secured a record number of seats in the October election.
-
-Want to stay updated on what’s happening in Israel? Sign up for Your Places: Global Update, and we’ll send our latest coverage to your inbox. It was unclear, however, if Mr. Eisenkot could count on support from all the lawmakers in his own Yashar party. On Tuesday, one of them, Chili Tropper, who had been expected to become minister of education in the new government, resigned from Parliament.
-
-It was widely reported that Mr. Tropper objected to the deal Mr. Eisenkot was making with U.T.J. and to the likelihood that the new government would also rely on support from the Arab-led parties.
-
-Mr. Tropper’s replacement in Parliament, a disabled veteran named Nir Hajbi, was expected to be sworn in just before the vote on the new government on Thursday. But a few other members of Yashar and of another party in Mr. Eisenkot’s bloc were also believed to be wavering.
-
-The agreement with United Torah Judaism, which was expected to be made public later, is said to allow full-time Torah students to continue to avoid military service, a central demand of the ultra-Orthodox party. A decades-old draft exemption was overturned by the Israeli Supreme Court in 2024, but ultra-Orthodox leaders have been pushing to legislate a new one.
-
-U.T.J. also pressed to maintain a longstanding autonomy in how the ultra-Orthodox community runs its schools and to preserve the so-called status quo on matters of religion and state, such as the ban on civil marriages in Israel and limits on public transportation on the Sabbath.
-
-“As part of the coalition agreement, we insisted on the three fundamental principles we had set forth from the very beginning,” a U.T.J. statement said. “Regulating the status of yeshiva students and Torah students, ensuring the independence of ultra-Orthodox education, and maintaining the status quo regarding religion and state.”
-
-That tens of thousands of ultra-Orthodox men dodge the draft has outraged many Israelis, particularly during the height of the Gaza war, when reservists served long tours of active duty.
-
-The rules on drafting were a big campaign issue during the election in October, when many political candidates in the anti-Netanyahu camp, including Mr. Eisenkot, pledged to compel the ultra-Orthodox to share the burden of military service. The election results left that camp without enough votes in Parliament to achieve all their goals on their own, forcing Mr. Eisenkot to compromise by taking on partners who oppose some of those goals.
-
-Mr. Eisenkot has prioritized removing Mr. Netanyahu over the conscription issue, but has promised to pass a draft exemption law that would satisfy not only the U.T.J. but also the army and that would clear a judicial review by the Supreme Court. That could prove an impossible task, though he and U.T.J. are effectively kicking the can down the road while they team up to drive Mr. Netanyahu from office.
-
-By contrast, even before forming a government, Mr. Eisenkot has moved quickly to begin fulfilling other major campaign promises through the legislative process. On Wednesday, lawmakers voted to repeal a 2025 law that allowed for more political influence over judicial appointments.
-
-Critics saw the law, which was a pillar of Mr. Netanyahu’s broader plan to overhaul the judiciary, as an affront to Israeli democracy because the courts often provide the only check on government power.
-
-Corrected on Dec. 9, 2026: An earlier version of this article misstated the surname of an Israeli politician. He is Nir Hajbi, not Hajmi. We acknowledge mistakes in our reporting with corrections. If you spot an error, please let us know at corrections@nytimes.com.Learn more.
-
-David M. Halbfinger is The Times’s Jerusalem bureau chief, leading coverage of Israel, Gaza and the West Bank. He also held that post from 2017 to 2021. He was the politics editor from 2021 to 2025.
+![img](./pics/no-unity.jpg "*Screenshot* del NYT 29nov2026")
 
 
-### 10dic2026 13:45 (hora CDMX)
+### ¿Tentación o patadas de ahogado?
 
-![img](./pics/rollcall.png)
-
-
-### Hay gobierno nuevo
-
-![img](./pics/posible.png)
+![img](./pics/nyt28nov2026.png "*Screenshot* del NYT 28nov2026")
 
 
-<a id="org04ddcce"></a>
+### Artículo del *New York Times* del 17nov2026 sobre la elección del nuevo *Speaker* de la 26a Knesset [aquí](./prensa/speaker-nyt-17nov2026.md).
+
+
+<a id="orgeedffd8"></a>
 
 # Examen parcial
 
@@ -301,7 +301,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   una conclusión que recapitule la investigación.
 
 
-<a id="org717354c"></a>
+<a id="orgf22e17e"></a>
 
 ## Consulte estos enlaces, tienen recursos útiles para investigar el caso
 
@@ -354,7 +354,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   <https://en.idi.org.il/israeli-elections-and-parties/elections/2022/>
 
 
-<a id="org4139eac"></a>
+<a id="org996cb35"></a>
 
 ## Algunos desarrollos relevantes
 
