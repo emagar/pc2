@@ -1,11 +1,11 @@
-- [Examen final](#org6a87a9c)
-  - [Tips para la presentación](#org3cc50f0)
-  - [Enunciado del trabajo final](#org792a471)
-  - [Winset calculator](#orgc3d714c)
-  - [Algunos recursos](#org7c0fc94)
-- [Examen parcial](#org91bb774)
-  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#org0b57951)
-  - [Algunos desarrollos relevantes](#orgd4d4a66)
+- [Examen final](#org59ba28f)
+  - [Tips para la presentación](#org824a97f)
+  - [Enunciado del trabajo final](#orgc168955)
+  - [Winset calculator](#org5270c76)
+  - [Algunos recursos](#orga0b5e23)
+- [Examen parcial](#orgd882f65)
+  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#orga030fbd)
+  - [Algunos desarrollos relevantes](#org0013b32)
 
 **Trabajos parcial y final**
 
@@ -14,21 +14,21 @@
 La evaluación del curso será una investigación y un análisis de la elección general que Israel celebrará el 27 de octubre próximo. El examen parcial consistirá en la entrega de un reporte general de la elección de la 26a Knesset. El examen final será un análisis de la negociación para hacer el nuevo gobierno israelí.
 
 
-<a id="org6a87a9c"></a>
+<a id="org59ba28f"></a>
 
 # Examen final
 
 Será el 12 de diciembre a las 11:30am cuando entregará un trabajo en equipo, hará una presentación en equipo, y hará una prueba escrita (como lo estipula el reglamento).
 
 
-<a id="org3cc50f0"></a>
+<a id="org824a97f"></a>
 
 ## Tips para la presentación
 
 Encontrará recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips-emm.md) (y otras más [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg)).
 
 
-<a id="org792a471"></a>
+<a id="orgc168955"></a>
 
 ## Enunciado del trabajo final
 
@@ -64,14 +64,14 @@ Laver y Shepsle ilustran esto con ejemplos de Alemania y de Irlanda. Lo anterior
 Con su reporte listo, prepararán una presentación de la conclusión de máximo 10 minutos. La presentación dará los elementos relevantes del contexto, justificará los supuestos, resumirá su análisis, y extraerá la importancia de su conclusión. Encontrarán recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg).
 
 
-<a id="orgc3d714c"></a>
+<a id="org5270c76"></a>
 
 ## Winset calculator
 
 Existe una herramienta, llamada [Winset calculator](https://github.com/emagar/ep3/tree/master/clases/03dem-parl/winsetCalc), para el análisis de escenarios en más de dos dimensiones. Está escrita en [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), un lenguaje informático viejo pero simple que aún es posible echar a andar desde la consola de sus máquinas. Analiza conceptos que no utilizamos (como los partidos fuertes), pero ofrece la posibilidad de verificar si el status quo y otras alternativas son vulnerables o invulnerables.
 
 
-<a id="org7c0fc94"></a>
+<a id="orga0b5e23"></a>
 
 ## Algunos recursos
 
@@ -273,7 +273,14 @@ Corrected on Dec. 9, 2026: An earlier version of this article misstated the surn
 David M. Halbfinger is The Times’s Jerusalem bureau chief, leading coverage of Israel, Gaza and the West Bank. He also held that post from 2017 to 2021. He was the politics editor from 2021 to 2025.
 
 
-<a id="org91bb774"></a>
+### 10dic2026 13:45 (hora CDMX)
+
+![img](./pics/rollcall.png)
+
+![img](./pics/posible.png)
+
+
+<a id="orgd882f65"></a>
 
 # Examen parcial
 
@@ -291,7 +298,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   una conclusión que recapitule la investigación.
 
 
-<a id="org0b57951"></a>
+<a id="orga030fbd"></a>
 
 ## Consulte estos enlaces, tienen recursos útiles para investigar el caso
 
@@ -344,7 +351,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   <https://en.idi.org.il/israeli-elections-and-parties/elections/2022/>
 
 
-<a id="orgd4d4a66"></a>
+<a id="org0013b32"></a>
 
 ## Algunos desarrollos relevantes
 
