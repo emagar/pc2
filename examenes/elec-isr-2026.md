@@ -1,11 +1,11 @@
-- [Examen final](#org96c2099)
-  - [Tips para la presentación](#orga9c505e)
-  - [Enunciado del trabajo final](#orgc1f247f)
-  - [Winset calculator](#org06cf59a)
-  - [Algunos recursos (reverso cronológico)](#orga4c5ab6)
-- [Examen parcial](#orgeedffd8)
-  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#orgf22e17e)
-  - [Algunos desarrollos relevantes](#org996cb35)
+- [Examen final](#org9385e6d)
+  - [Tips para la presentación](#org9cac45c)
+  - [Enunciado del trabajo final](#orgfd2bb75)
+  - [Winset calculator](#orgb38fa07)
+  - [Algunos recursos (reverso cronológico)](#orgc84d012)
+- [Examen parcial](#orgf47260a)
+  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#org968543e)
+  - [Algunos desarrollos relevantes](#orgf58b79a)
 
 **Trabajos parcial y final**
 
@@ -14,21 +14,21 @@
 La evaluación del curso será una investigación y un análisis de la elección general que Israel celebrará el 27 de octubre próximo. El examen parcial consistirá en la entrega de un reporte general de la elección de la 26a Knesset. El examen final será un análisis de la negociación para hacer el nuevo gobierno israelí.
 
 
-<a id="org96c2099"></a>
+<a id="org9385e6d"></a>
 
 # Examen final
 
 Será el 12 de diciembre a las 11:30am cuando entregará un trabajo en equipo, hará una presentación en equipo, y hará una prueba escrita (como lo estipula el reglamento).
 
 
-<a id="orga9c505e"></a>
+<a id="org9cac45c"></a>
 
 ## Tips para la presentación
 
 Encontrará recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips-emm.md) (y otras más [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg)).
 
 
-<a id="orgc1f247f"></a>
+<a id="orgfd2bb75"></a>
 
 ## Enunciado del trabajo final
 
@@ -64,16 +64,33 @@ Laver y Shepsle ilustran esto con ejemplos de Alemania y de Irlanda. Lo anterior
 Con su reporte listo, prepararán una presentación de la conclusión de máximo 10 minutos. La presentación dará los elementos relevantes del contexto, justificará los supuestos, resumirá su análisis, y extraerá la importancia de su conclusión. Encontrarán recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg).
 
 
-<a id="org06cf59a"></a>
+<a id="orgb38fa07"></a>
 
 ## Winset calculator
 
 Existe una herramienta, llamada [Winset calculator](https://github.com/emagar/ep3/tree/master/clases/03dem-parl/winsetCalc), para el análisis de escenarios en más de dos dimensiones. Está escrita en [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), un lenguaje informático viejo pero simple que aún es posible echar a andar desde la consola de sus máquinas. Analiza conceptos que no utilizamos (como los partidos fuertes), pero ofrece la posibilidad de verificar si el status quo y otras alternativas son vulnerables o invulnerables.
 
 
-<a id="orga4c5ab6"></a>
+<a id="orgc84d012"></a>
 
 ## Algunos recursos (reverso cronológico)
+
+
+### La división de algunas carteras del nuevo gobierno
+
+| Cartera            | Ministro  | Lista      |
+|------------------ |--------- |---------- |
+| PM                 | Eisenkot  | Yashar     |
+| Interior           | Eisenkot  | Yashar     |
+| Asuntos Religiosos | Eisenkot  | Yashar     |
+| Defensa            | Lieberman | Yisrael B. |
+| Seguridad Pública  | Golan     | Democrats  |
+| Educación          |           | Yashar     |
+| Finanzas           |           | Yashar     |
+| RR.EE.             |           | Yesh Atid  |
+| Justicia           |           | Yisrael B. |
+| Housing            |           | UTJ        |
+| Welfare            |           | Democrats  |
 
 
 ### Hay gobierno nuevo
@@ -264,9 +281,6 @@ But Mr. Guttentag said that frustration over the failure to enact a draft exempt
 
 “Bottom line, they’ll get together at the front of the yeshiva after morning prayers, they’ll confer as they have for years, and they’ll come out with a decision,” he said.
 
-
-### Anuncian posible gobierno pronto
-
 ![img](./pics/maybe.jpg "*Screenshot* del NYT 1dic2026")
 
 
@@ -283,7 +297,7 @@ But Mr. Guttentag said that frustration over the failure to enact a draft exempt
 ### Artículo del *New York Times* del 17nov2026 sobre la elección del nuevo *Speaker* de la 26a Knesset [aquí](./prensa/speaker-nyt-17nov2026.md).
 
 
-<a id="orgeedffd8"></a>
+<a id="orgf47260a"></a>
 
 # Examen parcial
 
@@ -301,7 +315,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   una conclusión que recapitule la investigación.
 
 
-<a id="orgf22e17e"></a>
+<a id="org968543e"></a>
 
 ## Consulte estos enlaces, tienen recursos útiles para investigar el caso
 
@@ -354,7 +368,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   <https://en.idi.org.il/israeli-elections-and-parties/elections/2022/>
 
 
-<a id="org996cb35"></a>
+<a id="orgf58b79a"></a>
 
 ## Algunos desarrollos relevantes
 
