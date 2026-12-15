@@ -1,11 +1,11 @@
-- [Examen final](#org9385e6d)
-  - [Tips para la presentación](#org9cac45c)
-  - [Enunciado del trabajo final](#orgfd2bb75)
-  - [Winset calculator](#orgb38fa07)
-  - [Algunos recursos (reverso cronológico)](#orgc84d012)
-- [Examen parcial](#orgf47260a)
-  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#org968543e)
-  - [Algunos desarrollos relevantes](#orgf58b79a)
+- [Examen final](#org658d3fe)
+  - [Tips para la presentación](#org4f0e2a1)
+  - [Enunciado del trabajo final](#org492e682)
+  - [Winset calculator](#orgd5bdfc6)
+  - [Algunos recursos (reverso cronológico)](#org002a410)
+- [Examen parcial](#orgb6e3ff0)
+  - [Consulte estos enlaces, tienen recursos útiles para investigar el caso](#orgfb31a87)
+  - [Algunos desarrollos relevantes](#org27ec719)
 
 **Trabajos parcial y final**
 
@@ -14,21 +14,21 @@
 La evaluación del curso será una investigación y un análisis de la elección general que Israel celebrará el 27 de octubre próximo. El examen parcial consistirá en la entrega de un reporte general de la elección de la 26a Knesset. El examen final será un análisis de la negociación para hacer el nuevo gobierno israelí.
 
 
-<a id="org9385e6d"></a>
+<a id="org658d3fe"></a>
 
 # Examen final
 
 Será el 12 de diciembre a las 11:30am cuando entregará un trabajo en equipo, hará una presentación en equipo, y hará una prueba escrita (como lo estipula el reglamento).
 
 
-<a id="org9cac45c"></a>
+<a id="org4f0e2a1"></a>
 
 ## Tips para la presentación
 
 Encontrará recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips-emm.md) (y otras más [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg)).
 
 
-<a id="orgfd2bb75"></a>
+<a id="org492e682"></a>
 
 ## Enunciado del trabajo final
 
@@ -64,16 +64,161 @@ Laver y Shepsle ilustran esto con ejemplos de Alemania y de Irlanda. Lo anterior
 Con su reporte listo, prepararán una presentación de la conclusión de máximo 10 minutos. La presentación dará los elementos relevantes del contexto, justificará los supuestos, resumirá su análisis, y extraerá la importancia de su conclusión. Encontrarán recomendaciones para preparar una presentación [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/tips.md) y [aquí](https://github.com/emagar/ep3/blob/master/tips-presentation/10-rules-oral-pres.jpeg).
 
 
-<a id="orgb38fa07"></a>
+<a id="orgd5bdfc6"></a>
 
 ## Winset calculator
 
 Existe una herramienta, llamada [Winset calculator](https://github.com/emagar/ep3/tree/master/clases/03dem-parl/winsetCalc), para el análisis de escenarios en más de dos dimensiones. Está escrita en [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)), un lenguaje informático viejo pero simple que aún es posible echar a andar desde la consola de sus máquinas. Analiza conceptos que no utilizamos (como los partidos fuertes), pero ofrece la posibilidad de verificar si el status quo y otras alternativas son vulnerables o invulnerables.
 
 
-<a id="orgc84d012"></a>
+<a id="org002a410"></a>
 
 ## Algunos recursos (reverso cronológico)
+
+
+### Las intrigas trasbambalina
+
+**How Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister**
+
+*Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.*
+
+NYT Dec. 15, 2026, 5:02 a.m. ET
+
+On the night of Dec. 6, when Gadi Eisenkot called the president of Israel and told him he was ready to form a new government, that wasn’t actually true. Mr. Eisenkot knew he still had days of grueling negotiations ahead.
+
+By the time the votes were counted in Parliament on Thursday, Mr. Eisenkot had sealed the deal — the last in a series of political feats that he had pulled off in pursuit of his overarching goal of toppling Benjamin Netanyahu from power.
+
+Mr. Eisenkot and his team had emerged from Israel’s Oct. 27 election believing that they had lost. The six weeks and two days that followed, culminating in the vote on Thursday in Parliament to confirm Mr. Eisenkot as prime minister, were like a Hebrew-language “House of Cards.” It was a tense political thriller packed with betrayal, deception and leaps of faith, with political careers and no less than war and peace hanging in the balance.
+
+This account is based on interviews with more than two dozen people involved in the coalition negotiations, representing every party that wound up in the new government and some that did not. Nearly all spoke on the condition of anonymity to divulge sensitive information without compromising their relationships with others involved.
+
+In those interviews, Mr. Eisenkot, 66, emerges as a savvy strategist with a steady hand but also a willingness to take risks. A career soldier who was widely underestimated because he had little previous political experience, he compensated by assembling a team of seasoned operatives, including a former Netanyahu chief of staff and another with a sideline as a World Series of Poker player.
+
+The qualities that Mr. Eisenkot displayed during the tortuous process of forming a government may reveal much about the kind of prime minister he will prove to be.
+
+Mr. Netanyahu tried hard, publicly and privately, to undermine his rival’s efforts. Mr. Eisenkot, however, had one enormous advantage. His potential partners had no trust in Mr. Netanyahu whatsoever.
+
+By contrast, Mr. Eisenkot was able to earn the trust even of some unlikely interlocutors. He struck a landmark deal with an ultra-Orthodox Jewish faction. The agreement could alter the fabric of life for Israel’s fastest-growing demographic group, by leading thousands of young ultra-Orthodox men to enlist — easing the military’s personnel crunch — but allowing many others who study Torah to avoid the draft.
+
+The suspense surrounding Mr. Eisenkot’s bid to assemble a coalition did not abate until the votes in Parliament, or the Knesset, were counted on Thursday night. With victory assured, his campaign manager, Ronen Manelis, and a political consultant, Ronen Aviani, screamed for joy and spun around in the back of the chamber, like the groom and best man at a Jewish wedding.
+
+The Opening: Liberman’s Gambit
+
+Mr. Eisenkot fell far short of his target. He’d hoped his Yashar party would wind up with the most votes and that his alliance of four parties, the “Change” bloc, would approach a 61-seat Knesset majority. Instead, the bloc got 48 seats. Mr. Netanyahu’s alliance won 53.
+
+Mr. Manelis said he believed Mr. Eisenkot had lost the election.
+
+One of Mr. Eisenkot’s partners, the left-wing Democrats, wanted a coalition with an Arab-led party that had fared surprisingly well in the election, but that would be a tall order in Israel’s heated political environment.
+
+Another partner, Naftali Bennett, was pressing for a unity government with none other than Mr. Netanyahu’s Likud party.
+
+A third partner, Avigdor Liberman, had another idea, according to two participants in the talks. He wanted to break up Mr. Netanyahu’s longstanding alliance with the ultra-Orthodox, or Haredim.
+
+A former defense minister, Mr. Liberman was the most experienced leader in Mr. Eisenkot’s bloc. His secular right-wing party had made grievances against Israel’s ultra-Orthodox rabbis the focus of its election campaigns.
+
+But he had also collaborated with the Haredim. And he was, at bottom, a pragmatist.
+
+After the election, he approached Haredi leaders for a meeting, the two participants said. He argued that there was only one way they could achieve power: by being kingmakers for Mr. Eisenkot.
+
+Haredi leaders felt burned by Mr. Netanyahu, who had repeatedly promised to favorably resolve the dispute over conscripting their young men but had failed to do so.
+
+Mr. Liberman argued that Mr. Eisenkot would be able to deliver for them, they said.
+
+On Nov. 5, leaders of the largest Haredi faction, United Torah Judaism, with seven Knesset seats, announced they would not recommend that Mr. Netanyahu be given the mandate to form a government. The next morning, Mr. Liberman published a statement reversing his longstanding opposition to joining a government with the Haredi parties.
+
+“This pains me, and I know it pains many others as well,” he wrote. But he said it was important to “look several moves ahead.”
+
+At the same time, he also ruled out a government that depended on any Arab-led party.
+
+If Mr. Eisenkot had a path forward, Mr. Liberman was making clear, it would have to involve the ultra-Orthodox.
+
+Some on Mr. Eisenkot’s team said they suspected Mr. Liberman was secretly trying to sink their efforts, perhaps in some elaborate plan to make himself prime minister.
+
+Mr. Eisenkot had tried to keep all his options open so as to maintain leverage in negotiations with prospective partners. But Mr. Liberman was effectively tying Mr. Eisenkot’s hands.
+
+As Mr. Eisenkot accepted the mandate from Israel’s president on Nov. 8 to form a government, his top negotiators felt cornered: The Haredi lawmakers knew they held the keys. That meant they could name their price. And their demands might be too much for some of Mr. Eisenkot’s other allies to swallow.
+
+United Torah Judaism’s rejection of its longtime ally, Mr. Netanyahu, meanwhile, prompted the premier to call for a unity government with Mr. Eisenkot.
+
+Mr. Eisenkot’s team put little stock in Mr. Netanyahu’s sincerity. But his calls for unity — and Mr. Bennett’s strangely dogged efforts to promote a unity government — had a silver lining for Mr. Eisenkot. They gave his negotiators leverage with the Haredim. A unity government, after all, would be so large that the ultra-Orthodox faction would be left with little political clout.
+
+By the end of November, Mr. Eisenkot’s talks with the ultra-Orthodox were nearing a critical moment: the point at which the faction’s spiritual leaders could be asked to authorize entering into a possible deal with him.
+
+The Middle Game: Bennett’s Deception
+
+Mr. Bennett, a right-wing lawmaker, had served as prime minister for a year. He mounted a political comeback this year but was surpassed in the October election by Mr. Eisenkot.
+
+In public, he portrayed himself as a pillar of the anti-Netanyahu bloc, even heckling the premier from the front row of the Knesset. But his aides said they began to suspect he was actually working to benefit Mr. Netanyahu.
+
+Two of Mr. Bennett’s own aides said they started to notice he was keeping things from them. One said he learned from a news outlet that Mr. Bennett had met with Mr. Netanyahu on Nov. 18. And after Mr. Bennett met with the far-right lawmaker Bezalel Smotrich, a key Netanyahu ally, Mr. Bennett lied about it to his own aides. (He later called this a mistake.) A spokesman publicly denied the meeting had occurred, not knowing it had.
+
+Mr. Eisenkot’s negotiators said they had hoped that Mr. Bennett would be the first party leader to sign a formal agreement to join a coalition with him. But Mr. Bennett dragged his feet.
+
+One Eisenkot negotiator accompanied Mr. Bennett to discussions with a Netanyahu lawyer over a possible unity government. But Mr. Bennett belittled so many of the arguments on behalf of Mr. Eisenkot that the negotiator told colleagues that Mr. Bennett was acting as a double agent for Mr. Netanyahu, two members of the team said.
+
+Mr. Bennett declined to be interviewed for this article, and a spokesman did not respond to written questions.
+
+By Nov. 30, Yair Lapid, who had joined with Mr. Bennett before the election to form the Beyachad (Together) party — one in the “Change” bloc — was impatient to sign with Mr. Eisenkot. Mr. Lapid gave Mr. Bennett an ultimatum, several people briefed on the exchange said: Agree to a coalition deal by 11 the next morning or he would break up their alliance and go with Mr. Eisenkot on his own.
+
+Mr. Bennett complied, and Mr. Lapid announced Beyachad’s deal with Mr. Eisenkot on Dec. 1.
+
+But the following night, Mr. Bennett appeared on national television and bashed the ultra-Orthodox, vowing to keep his promises to crack down on their draft dodgers for the sake of other Israelis who serve in the military.
+
+With Mr. Eisenkot on the verge of persuading the ultra-Orthodox to join up with him, Mr. Bennett appeared to be trying to blow up the deal.
+
+In a conference room at the Dan Accadia hotel in Herzliya, where Mr. Eisenkot and his negotiators watched Mr. Bennett’s speech on a big TV screen, the air went out of the room, three people there said.
+
+Mr. Eisenkot urged calm, the three people said. “Let’s have a glass of cold water,” he said — Israeli for “Chill out.”
+
+A little while later, Mr. Eisenkot smiled and spoke up, the three all recalled. He said that they were stuck in the “kill zone,” army jargon for when the enemy has the high ground. They had two options, he said: “Create a smoke screen and retreat” or “unleash a massive artillery barrage and charge forward.”
+
+Mr. Eisenkot made his decision: “Let’s charge forward.”
+
+It was one of Mr. Bennett’s closest advisers who pointed the way, two of his aides said. Nir Novak, a wealthy businessman who had helped Mr. Bennett choose the six lawmakers on his slate, knew they were intent on toppling Mr. Netanyahu.
+
+Mr. Novak quickly invited them all to his home outside Tel Aviv the next morning. Over shots of espresso, the six lawmakers all agreed to dump Mr. Bennett and stick with Mr. Eisenkot’s coalition.
+
+Mr. Bennett was now a lawmaker without a party.
+
+The Endgame
+
+Mr. Netanyahu and his allies seemed to try everything to derail Mr. Eisenkot.
+
+Mr. Netanyahu publicly demonized the Arab-led parties, whose constituents make up about one in five Israelis, aiming to make it even more difficult for Mr. Eisenkot to rely on them if necessary. He alleged without evidence they had stolen the election.
+
+The prime minister’s allies assailed Mr. Eisenkot’s backers, like the 24-year-old lawmaker Yonatan Shalev, whom a Likud lawmaker, Almog Cohen, called “snot boy” in a parliamentary session. Netanyahu supporters protested outside the home of another lawmaker’s older parents.
+
+Mr. Netanyahu even persuaded an American ultra-Orthodox billionaire to lean on the Haredi faction’s spiritual leaders, according to Israel Cohen, a Haredi commentator close to ultra-Orthodox leadership. Mr. Cohen said the premier even called him and argued that he would do better by the Haredim than Mr. Eisenkot could.
+
+“Netanyahu turned over every stone,” Mr. Cohen said.
+
+A Netanyahu spokesman did not respond to requests for comment.
+
+Mr. Eisenkot’s team achieved a breakthrough when the most senior Haredi rabbi, Dov Lando, 96, greenlit a conscription deal on Dec. 6. For the first time, he agreed to support requiring young Haredi men who weren’t engaged in full-time religious studies to enlist in the military.
+
+But a signed agreement was still days away. And Mr. Eisenkot’s mandate to form a government was expiring that night.
+
+He had the option of asking the president, Isaac Herzog, for a two-week extension. Mr. Eisenkot and his team debated all day whether to do so, several participants said. Mr. Liberman suggested asking for only a week.
+
+But every day that went by gave Mr. Netanyahu more time to try to win defections from Mr. Eisenkot’s fragile coalition.
+
+So about 9 p.m., Mr. Eisenkot called Mr. Herzog and said he had succeeded in forming a government.
+
+It was a bluff. The deal with the ultra-Orthodox party was not yet signed, and without it, the outcome was in doubt. Mr. Eisenkot planned on taking power regardless, relying if necessary on two Arab-led parties for the crucial votes. But doing so might cause others in his coalition to balk.
+
+The law gave Mr. Eisenkot seven more days before a vote on his governing coalition had to be held. But his team feared that Mr. Netanyahu, if still in office, might reignite war with Iran to forestall the change of government, four of them said.
+
+Mr. Eisenkot’s team gave the ultra-Orthodox until Dec. 9 to sign. That would allow for a Knesset vote on a new government on Dec. 10.
+
+Ultimately, reaching a deal with the ultra-Orthodox faction took two more long days, culminating in an all-nighter that ended on the morning of Dec. 9.
+
+The suspense wasn’t over. Even as lawmakers headed to the Knesset vote the next day, the result was up in the air.
+
+Would there be more defections over Mr. Eisenkot’s concessions to the Haredim? Would some of the Haredi faction’s more Netanyahu-friendly lawmakers refuse to comply with the top rabbis’ instructions? Would enough lawmakers stick with Mr. Eisenkot to turn Mr. Netanyahu out of power?
+
+The answer, in each case, was yes.
+
+Aaron Boxerman and Adam Rasgon contributed reporting.
 
 
 ### La división de algunas carteras del nuevo gobierno
@@ -297,7 +442,7 @@ But Mr. Guttentag said that frustration over the failure to enact a draft exempt
 ### Artículo del *New York Times* del 17nov2026 sobre la elección del nuevo *Speaker* de la 26a Knesset [aquí](./prensa/speaker-nyt-17nov2026.md).
 
 
-<a id="orgf47260a"></a>
+<a id="orgb6e3ff0"></a>
 
 # Examen parcial
 
@@ -315,7 +460,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   una conclusión que recapitule la investigación.
 
 
-<a id="org968543e"></a>
+<a id="orgfb31a87"></a>
 
 ## Consulte estos enlaces, tienen recursos útiles para investigar el caso
 
@@ -368,7 +513,7 @@ A grandes rasgos, su reporte incluirá lo siguiente:
 -   <https://en.idi.org.il/israeli-elections-and-parties/elections/2022/>
 
 
-<a id="orgf58b79a"></a>
+<a id="org27ec719"></a>
 
 ## Algunos desarrollos relevantes
 
